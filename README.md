@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0091-decode-ways](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0091-decode-ways) |
@@ -120,6 +122,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Union-Find
 |  |
