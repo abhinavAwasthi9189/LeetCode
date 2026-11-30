@@ -1,17 +1,12 @@
 class Solution {
 public:
     bool canJump(vector<int>& nums) {
-        int n = nums.size();
-        vector<bool> Val(n,false);
-        Val[n-1]=true;
-        for(int i = n-2;i>=0;i--){
-            int k = 0;
-            while(k+i<n&&k<=nums[i]){
-                Val[i]=Val[i]|Val[i+k];
-                if(Val[i]){break;}
-                k++;
-            }
+        if(nums.size()<2){return true;}
+        if(nums[0]==0){return false;}
+        for(int i =1;i<nums.size()-1;i++){
+            nums[i]=std::max(nums[i-1]-1,nums[i]);
+            if(nums[i]==0){return false;}
         }
-        return Val[0];
+        return nums[nums.size()-2]!=0;
     }
 };
