@@ -14,6 +14,7 @@
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0088-merge-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -98,6 +99,7 @@
 | [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0091-decode-ways](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0091-decode-ways) |
 ## Manacher
 |  |
@@ -120,6 +122,7 @@
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0064-minimum-path-sum) |
 ## Greedy
 |  |
 | ------- |
