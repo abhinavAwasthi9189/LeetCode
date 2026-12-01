@@ -2,6 +2,7 @@ class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
         int n = s.length();
+        //for the special empty vector case
         if(n==0){return 0;}
         std::set<char> st;
         int Lmax=1;
