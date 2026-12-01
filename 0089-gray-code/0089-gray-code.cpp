@@ -1,10 +1,12 @@
 class Solution {
 public:
     vector<int> grayCode(int n) {
+        //one of the extra cases
         if(n==0){
             std::vector<int> V;
             return V;
         }
+        //the base case
         if(n==1){
             std::vector<int> V;
             V.push_back(0);
