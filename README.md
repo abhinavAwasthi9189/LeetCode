@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0035-search-insert-position) |
+| [0051-n-queens](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0057-insert-interval) |
@@ -140,6 +141,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0051-n-queens) |
 | [0089-gray-code](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0090-subsets-ii) |
 ## Divide and Conquer
@@ -150,4 +152,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
