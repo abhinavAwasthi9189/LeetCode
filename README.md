@@ -58,6 +58,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0038-count-and-say](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0058-length-of-last-word) |
 | [0091-decode-ways](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0151-reverse-words-in-a-string) |
