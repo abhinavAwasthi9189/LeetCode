@@ -1,16 +1,17 @@
 class Solution {
 public:
     int firstMissingPositive(vector<int>& nums) {
-        for(int i=0; i<nums.size();i++){
+        const int n = nums.size();
+        for(int i=0; i<n;i++){
             int x = nums[i];
-            while(nums[i]<=nums.size()&&nums[i]>0 && nums[nums[i]-1]!=nums[i]){
+            while(nums[i]<=n&&nums[i]>0 && nums[nums[i]-1]!=nums[i]){
                 swap(nums[i],nums[nums[i]-1]);
             }
         }
         for(int n:nums){std::cout << n << '\n';}
-        for(int i =0;i<nums.size();i++){
+        for(int i =0;i<n;i++){
             if(nums[i]!=i+1){return i+1;}
         }
-        return nums.size()+1;
+        return n+1;
     }
 };
