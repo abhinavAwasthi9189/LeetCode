@@ -11,6 +11,7 @@
 | [0027-remove-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0039-combination-sum) |
+| [0041-first-missing-positive](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0041-first-missing-positive) |
 | [0051-n-queens](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
@@ -31,6 +32,7 @@
 | [0012-integer-to-roman](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0041-first-missing-positive](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Math
