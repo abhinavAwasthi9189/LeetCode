@@ -12,6 +12,7 @@
 | [0035-search-insert-position](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
@@ -74,6 +75,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0151-reverse-words-in-a-string) |
@@ -109,6 +111,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -174,8 +177,13 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0032-longest-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
