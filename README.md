@@ -13,6 +13,7 @@
 | [0039-combination-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
@@ -43,6 +44,7 @@
 | [0007-reverse-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0089-gray-code) |
 | [0189-rotate-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0189-rotate-array) |
@@ -137,6 +139,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0064-minimum-path-sum) |
 ## Greedy
