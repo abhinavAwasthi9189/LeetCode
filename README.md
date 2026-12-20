@@ -104,6 +104,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0061-rotate-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
