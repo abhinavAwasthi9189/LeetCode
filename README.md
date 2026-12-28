@@ -27,6 +27,7 @@
 | [0198-house-robber](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0198-house-robber) |
 | [0485-max-consecutive-ones](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -206,4 +207,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
