@@ -24,6 +24,7 @@
 | [0090-subsets-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0198-house-robber) |
 | [0485-max-consecutive-ones](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Hash Table
@@ -121,6 +122,7 @@
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0091-decode-ways](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0091-decode-ways) |
+| [0198-house-robber](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0198-house-robber) |
 ## Manacher
 |  |
 | ------- |
