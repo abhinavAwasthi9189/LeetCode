@@ -54,6 +54,7 @@
 | [0048-rotate-image](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0089-gray-code) |
+| [0168-excel-sheet-column-title](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0189-rotate-array) |
 | [0371-sum-of-two-integers](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -75,6 +76,7 @@
 | [0058-length-of-last-word](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0058-length-of-last-word) |
 | [0091-decode-ways](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0151-reverse-words-in-a-string) |
+| [0168-excel-sheet-column-title](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Two Pointers
 |  |
