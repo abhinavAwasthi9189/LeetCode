@@ -40,6 +40,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0141-linked-list-cycle) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Math
 |  |
@@ -84,6 +85,7 @@
 | [0042-trapping-rain-water](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0189-rotate-array) |
 ## Trie
@@ -109,6 +111,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0061-rotate-list) |
+| [0141-linked-list-cycle](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0237-delete-node-in-a-linked-list](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 ## Recursion
 |  |
@@ -215,4 +218,8 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
