@@ -25,6 +25,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0198-house-robber) |
 | [0485-max-consecutive-ones](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -41,6 +42,7 @@
 | [0041-first-missing-positive](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0169-majority-element) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Math
 |  |
@@ -147,6 +149,7 @@
 | ------- |
 | [0056-merge-intervals](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0169-majority-element) |
 ## Matrix
 |  |
 | ------- |
@@ -181,6 +184,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+| [0169-majority-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0169-majority-element) |
 ## Quicksort
 |  |
 | ------- |
@@ -239,4 +243,12 @@
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
