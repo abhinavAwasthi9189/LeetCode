@@ -24,6 +24,7 @@
 | [0090-subsets-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0198-house-robber) |
 | [0485-max-consecutive-ones](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -98,6 +99,7 @@
 | ------- |
 | [0089-gray-code](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0136-single-number) |
 | [0371-sum-of-two-integers](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0371-sum-of-two-integers) |
 ## Linked List
 |  |
