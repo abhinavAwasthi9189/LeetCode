@@ -53,6 +53,7 @@
 | [0013-roman-to-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0189-rotate-array) |
@@ -132,6 +133,7 @@
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0198-house-robber) |
 ## Manacher
@@ -253,4 +255,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0169-majority-element) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
