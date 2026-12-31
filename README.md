@@ -20,6 +20,7 @@
 | [0057-insert-interval](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -53,6 +54,7 @@
 | [0013-roman-to-integer](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0168-excel-sheet-column-title) |
