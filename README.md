@@ -55,6 +55,7 @@
 | [0048-rotate-image](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0168-excel-sheet-column-title) |
@@ -177,6 +178,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0069-sqrtx) |
 ## Backtracking
 |  |
 | ------- |
@@ -261,4 +263,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0070-climbing-stairs) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/abhinavAwasthi9189/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
